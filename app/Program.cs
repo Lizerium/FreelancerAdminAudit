@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 25 декабря 2026 06:51:42
- * Version: 1.0.273
+ * Last Updated: 26 декабря 2026 11:26:22
+ * Version: 1.0.274
  */
 
 using System.Net.Sockets;
